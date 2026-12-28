@@ -2,6 +2,12 @@
 
 By **Sachin Rajagopal**, B.Tech AI & Data Science student at RIT Chennai.
 
+## ▶️ Live app
+
+**Try CardioAI live: https://cardiocaipredictor.ai.studio/**
+
+Open the link in any browser — no download needed.
+
 ## Project idea
 
 CardioC AI Arrest is a first-year student prototype that explores how simple
